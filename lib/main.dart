@@ -1,40 +1,27 @@
 // =============================================================================
-// OMNI-GÉNESIS — Entrypoint
+// OMNI-GÉNESIS — Entrypoint (Misión 2)
+// MaterialApp.router con GoRouter + CyberpunkTheme
 // Patente INAPI N° 2026-01041
 // =============================================================================
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_dotenv/flutter_dotenv.dart';
-// import 'package:firebase_core/firebase_core.dart';
-// import 'firebase_options.dart'; // TODO: Generar con `flutterfire configure`
-import 'app.dart';
+import 'core/theme/cyberpunk_theme.dart';
+import 'core/router/app_router.dart';
 
-Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
+void main() {
+  runApp(const OmniApp());
+}
 
-  // -------- Carga de variables de entorno (.env) --------
-  await dotenv.load(fileName: ".env");
+class OmniApp extends StatelessWidget {
+  const OmniApp({super.key});
 
-  // -------- Firebase Initialization (V2.0) --------
-  // TODO: Ejecutar `flutterfire configure` para generar firebase_options.dart
-  // Una vez generado, descomentar las siguientes líneas:
-  // await Firebase.initializeApp(
-  //   options: DefaultFirebaseOptions.currentPlatform,
-  // );
-
-  // -------- Bloqueo de orientación — UI clínica en portrait-primary --------
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-
-  // -------- Overlay transparente para HUD inmersivo --------
-  SystemChrome.setSystemUIOverlayStyle(
-    const SystemUiOverlayStyle(
-      statusBarColor: Colors.transparent,
-      statusBarIconBrightness: Brightness.light,
-      systemNavigationBarColor: Color(0xFF05070D),
-      systemNavigationBarIconBrightness: Brightness.light,
-    ),
-  );
-
-  runApp(const OmniGenesisApp());
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp.router(
+      title: 'OMNI Genesis',
+      theme: CyberpunkTheme.theme,
+      debugShowCheckedModeBanner: false,
+      routerConfig: appRouter,
+    );
+  }
 }
