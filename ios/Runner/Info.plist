@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Omni Genesis App</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>omni_genesis_app</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneClassName</key>
+					<string>UIWindowScene</string>
+					<key>UISceneConfigurationName</key>
+					<string>flutter</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<!-- ========================================== -->
+	<!-- OMNI-GÉNESIS 37 — Permisos iOS V2.0       -->
+	<!-- Patente INAPI N° 2026-01041               -->
+	<!-- ========================================== -->
+	<!-- Ubicación: Geolocalización de crisis metabólicas -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 requiere acceso a tu ubicación para geolocalizar crisis metabólicas y coordinar respuestas de emergencia con nodos B2B cercanos (Horno Rational, Dispensador IoT).</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 necesita acceso continuo a tu ubicación para monitoreo metabólico en segundo plano y activación automática del protocolo de rescate ante crisis detectadas por sensores biométricos.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 utiliza tu ubicación para transducción metabólica de bucle cerrado: detección de crisis, geolocalización de nodos B2B y coordinación de respuesta terapéutica automatizada.</string>
+	<!-- Salud: Integración con Apple Health -->
+	<key>NSHealthShareUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 lee datos de glucosa, variabilidad cardíaca (HRV) y actividad física desde Apple Health para alimentar el algoritmo de transducción metabólica (Cerebro Gemini) y predecir crisis antes de que ocurran.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 escribe eventos de rescate, tickets Rational y justificaciones médicas en Apple Health para auditoría clínica y trazabilidad WORM del sistema de bucle cerrado.</string>
+	<!-- Bluetooth: Sensores biométricos -->
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>OMNI-GÉNESIS 37 se conecta vía Bluetooth a sensores médicos (FreeStyle Libre, Oura Ring, Polar H10) para telemetría biométrica en tiempo real y activación del protocolo de rescate.</string>
+	<!-- Notificaciones: Alertas críticas -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+		<string>location</string>
+		<string>bluetooth-central</string>
+	</array>
+	<!-- ModelViewer: Renderizado 3D nativo -->
+	<key>io.flutter.embedded_views_preview</key>
+	<true/>
+</dict>
+</plist>
