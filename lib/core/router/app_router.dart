@@ -13,6 +13,7 @@ import '../../features/onboarding/onboarding_page.dart';
 import '../../features/onboarding/onboarding_success_page.dart';
 import '../../features/partners/partners_page.dart';
 import '../../features/dashboard/dashboard_page.dart';
+import '../../features/gemelo_digital/gemelo_digital_page.dart';
 import '../../core/models/plan_model.dart';
 
 final appRouter = GoRouter(
@@ -68,6 +69,12 @@ final appRouter = GoRouter(
     GoRoute(
       path: '/dashboard',
       builder: (context, state) => const DashboardPage(),
+    ),
+
+    // ── M5: Gemelo Digital (Quirófano Digital) ────────────────────────────────
+    GoRoute(
+      path: '/gemelo-digital',
+      builder: (context, state) => const GemeloDigitalPage(),
     ),
   ],
 );
