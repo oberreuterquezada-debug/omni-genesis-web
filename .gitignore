@@ -23,6 +23,12 @@ migrate_working_dir/
 # is commented out by default.
 #.vscode/
 
+# Secrets — never commit API keys (copy .env.example → .env locally)
+.env
+
+# Firebase local deploy cache
+.firebase/
+
 # Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
